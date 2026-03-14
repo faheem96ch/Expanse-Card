@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<br><hr>
+<title>Hostel Student Expense Bill</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>Student Expense Bill</h1>
+
+<div class="container">
+
+<h2>Add Bill for Expense <i>(Kharcha Pani)</i></h2>
+
+<input type="text" id="owner" placeholder="Name">
+
+<input type="text" id="student" placeholder="Boy's Name">
+
+<input type="text" id="category" placeholder="Expense Name (Chai, Advance, Transport etc)">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<button onclick="addExpense()">Add List</button>
+
+<h2>List of Expenses</h2>
+
+<table>
+
+<tr>
+<th>Naam</th>
+<th>Boy's</th>
+<th>Date & Time</th>
+<th>Expense</th>
+<th>Amount</th>
+</tr>
+
+<tbody id="table"></tbody>
+
+</table>
+
+<h2>Total: <span id="total">0</span> Rs</h2>
+
+<button onclick="downloadReceipt()">Download Receipt</button>
+
+<button onclick="clearExpenses()">Clear List Data</button>
+<br><br><br><br>
+
+</div>
+
+<script src="script.js"></script>
+<br>
+        <hr><p><center><i>Copyright © 2026 Muhammad Faheem Channa</i></p></center><hr><hr>
+
+<br><br><br><br><br>
+
+</body>
+</html>
